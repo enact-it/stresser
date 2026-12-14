@@ -77,7 +77,7 @@ jobs:
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069
 
       - name: Log in to the Container registry
-        uses: docker/login-action@783ae9cac559640a24c9212dfa6cd9e998252f9a
+        uses: docker/login-action@d07b870523fba3075ee6323a6332c990e4ec6017
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
